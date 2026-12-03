@@ -1,0 +1,27 @@
+# ACGLT reviewer materials
+
+This repository accompanies the study *Experimentally grounded multimodal molecular learning enables antioxidant peptide screening and structure–activity interpretation*. It contains selected source code and a six-peptide example from the synthesis panel.
+
+| Path | Contents |
+| --- | --- |
+| [`classifier/`](classifier/) | ACGLT multimodal classifier architecture and a synthetic forward-pass example |
+| [`regression/`](regression/) | Assay-conditioned atom Transformer, fold-fitting routines, and a synthetic smoke example |
+| [`data/`](data/) | Six representative peptide sequences and their measured DPPH and ABTS activities |
+| [`sequence_identity.py`](sequence_identity.py) | Global sequence identity calculation used for the sequence-independence analysis |
+
+## Run the code examples
+
+Create a Python 3.10 environment and install the dependencies from the repository root. The code examples run on CPU.
+
+```bash
+python -m pip install -r requirements.txt
+python -m classifier.example
+python -m regression.smoke_demo
+python sequence_identity.py TVY TVYL
+```
+
+The identity example returns three exact matches across four alignment columns (75.00%). The classifier and regression smoke examples use synthetic feature inputs to exercise model interfaces.
+
+## Release scope
+
+The activity CSV contains measured percentages for the representative peptides discussed in the manuscript. This release supports inspection of the model implementations, their input interfaces, and the sequence identity rule. Reproducing the manuscript's fitted predictions or benchmark scores requires additional study artifacts, including the complete inputs and trained checkpoints.
