@@ -1,0 +1,7 @@
+peptide_subset,n,assay,spearman_rho,p_value_two_sided,score_rank_ss,activity_rank_ss,centered_rank_cross_product
+All synthesised peptides,95,DPPH,0.3250699888017917,0.001308027555992519,71440,71440,23223
+All synthesised peptides,95,ABTS,0.4168533034714446,2.644012504309731e-05,71440,71440,29780
+Sequence identity <70% to screening model fitting set,79,DPPH,0.2951557935735151,0.00827357902288494,41080,41080,12125
+Sequence identity <70% to screening model fitting set,79,ABTS,0.3626338851022395,0.00102220341421389,41080,41080,14897
+Sequence identity <70% to screening model development set,77,DPPH,0.3161575266838424,0.005092425243540354,38038,38038,12026
+Sequence identity <70% to screening model development set,77,ABTS,0.391476944108523,0.0004305172364778768,38038,38038,14891

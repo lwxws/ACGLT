@@ -1,13 +1,15 @@
 # ACGLT reviewer materials
 
-This repository accompanies the study *Experimentally grounded multimodal molecular learning enables antioxidant peptide screening and structure–activity interpretation*. It contains selected source code and a six-peptide example from the synthesis panel.
+This repository accompanies the study *Experimentally grounded multimodal molecular learning enables antioxidant peptide screening and structure–activity interpretation*. It contains selected source code, a six-peptide example from the synthesis panel, and the aggregate data for Table S5C and S5D.
 
 | Path | Contents |
 | --- | --- |
 | [`classifier/`](classifier/) | ACGLT multimodal classifier architecture and a synthetic forward-pass example |
 | [`regression/`](regression/) | Assay-conditioned atom Transformer, fold-fitting routines, and a synthetic smoke example |
-| [`data/`](data/) | Six representative peptide sequences and their measured DPPH and ABTS activities |
+| [`data/representative_peptide_activity.csv`](data/representative_peptide_activity.csv) | Six representative peptide sequences and their measured DPPH and ABTS activities |
 | [`sequence_identity.py`](sequence_identity.py) | Global sequence identity calculation used for the sequence-independence analysis |
+| [`data/table_s5_sequence_overlap.csv`](data/table_s5_sequence_overlap.csv) | Table S5C black bean library and synthesis-panel overlap counts |
+| [`data/table_s5_activity_correlations.csv`](data/table_s5_activity_correlations.csv) | Table S5D Spearman correlations, P values, and aggregate rank statistics |
 
 ## Run the code examples
 

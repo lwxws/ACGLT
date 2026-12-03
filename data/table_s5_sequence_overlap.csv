@@ -1,0 +1,11 @@
+reference_set,reference_n,query_set,query_n,exact_match_n,identity_ge90_n,identity_ge80_n,identity_ge70_n,exact_match_antioxidant_n,exact_match_background_n
+Original development set,2411,Black bean library,1086,11,12,18,75,9,2
+Original development set,2411,Synthesised peptides,95,0,0,1,18,0,0
+Original complete dataset,3013,Black bean library,1086,14,15,21,90,12,2
+Original complete dataset,3013,Synthesised peptides,95,0,0,1,23,0,0
+Screening model fitting set,1939,Black bean library,1086,9,10,13,64,9,0
+Screening model fitting set,1939,Synthesised peptides,95,0,0,0,16,0,0
+Screening model development set,2387,Black bean library,1086,11,12,15,74,11,0
+Screening model development set,2387,Synthesised peptides,95,0,0,0,18,0,0
+Screening model complete dataset,2984,Black bean library,1086,13,14,18,79,12,1
+Screening model complete dataset,2984,Synthesised peptides,95,0,0,0,19,0,0
