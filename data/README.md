@@ -1,4 +1,20 @@
-# Representative peptide activities
+# Study data
+
+## Ranked black bean peptide library
+
+[`black_bean_peptide_library_1086.csv`](black_bean_peptide_library_1086.csv) contains all 1,086 unique peptide sequences identified by LC–MS/MS and ranked for screening in Fig. 4A. The row order and values come from the archived screening output used for Table S5 and Table S6.
+
+| Column | Definition |
+| --- | --- |
+| `sequence` | Peptide sequence in one-letter amino acid notation |
+| `rank` | Original screening rank, with 1 denoting the highest score |
+| `rank_fraction` | Original rank divided by 1,086 |
+| `peptide_length` | Number of amino acid residues |
+| `classifier_score` | Archived score from the checkpoint used to rank the black bean library |
+
+Classifier scores are model outputs used for prioritisation. Experimental assay measurements for the representative peptides are listed separately below.
+
+## Representative peptide activities
 
 `representative_peptide_activity.csv` contains the six synthesised black bean-derived peptides selected for the molecular interpretation figures in the manuscript. The rows follow the panel order in Figures 5 and 6.
 

@@ -1,11 +1,12 @@
 # ACGLT reviewer materials
 
-This repository accompanies the study *Experimentally grounded multimodal molecular learning enables antioxidant peptide screening and structure–activity interpretation*. It contains selected source code, a six-peptide example from the synthesis panel, and the aggregate data for Table S5C and S5D.
+This repository accompanies the study *Experimentally grounded multimodal molecular learning enables antioxidant peptide screening and structure–activity interpretation*. It contains selected source code, the ranked black bean peptide library, example activity measurements, and the aggregate data for Table S5C and S5D.
 
 | Path | Contents |
 | --- | --- |
 | [`classifier/`](classifier/) | ACGLT multimodal classifier architecture and a synthetic forward-pass example |
 | [`regression/`](regression/) | Assay-conditioned atom Transformer, fold-fitting routines, and a synthetic smoke example |
+| [`data/black_bean_peptide_library_1086.csv`](data/black_bean_peptide_library_1086.csv) | All 1,086 black bean peptide sequences, lengths, original screening ranks, and classifier scores |
 | [`data/representative_peptide_activity.csv`](data/representative_peptide_activity.csv) | Six representative peptide sequences and their measured DPPH and ABTS activities |
 | [`sequence_identity.py`](sequence_identity.py) | Global sequence identity calculation used for the sequence-independence analysis |
 | [`data/table_s5_sequence_overlap.csv`](data/table_s5_sequence_overlap.csv) | Table S5C black bean library and synthesis-panel overlap counts |
@@ -26,4 +27,4 @@ The identity example returns three exact matches across four alignment columns (
 
 ## Release scope
 
-The activity CSV contains measured percentages for the representative peptides discussed in the manuscript. This release supports inspection of the model implementations, their input interfaces, and the sequence identity rule. Reproducing the manuscript's fitted predictions or benchmark scores requires additional study artifacts, including the complete inputs and trained checkpoints.
+The library CSV records the original screening output behind Fig. 4A. The activity CSV contains measured percentages for the six representative peptides discussed in the manuscript. This release supports inspection of the model implementations, their input interfaces, and the sequence identity rule. Reproducing the manuscript's fitted predictions or benchmark scores requires additional study artifacts, including the complete training inputs and trained checkpoints.
