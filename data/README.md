@@ -36,6 +36,10 @@ Classifier scores are model outputs used for prioritisation. Experimental assay 
 
 This subset documents the tabular assay labels for the representative peptides. Calculating the reported regression metrics uses the full experimental panel and the corresponding out-of-fold predictions.
 
+## B. Variation in regression performance across five cross-validation repeats
+
+[`regression_cv_repeat_variation.csv`](regression_cv_repeat_variation.csv) reports the mean ± sample SD of R², RMSE and MAE across five repeats of the original random five-fold validation of the locked 180-epoch regression model. The five held-out folds were pooled within each repeat to calculate each metric on 95 peptides per assay. RMSE and MAE are in percentage points (pp).
+
 ## Table S5C sequence overlap
 
 [`table_s5_sequence_overlap.csv`](table_s5_sequence_overlap.csv) reports exact matches and cumulative identity counts for the 1,086-peptide black bean library and the 95 synthesised peptides. Each query contributes at most once to a threshold count, based on its maximum global identity against the indicated reference set. The thresholds ≥90%, ≥80%, and ≥70% include exact matches. Identity is the number of exact matches divided by the number of full alignment columns, using the scoring rule in [`sequence_identity.py`](../sequence_identity.py).
