@@ -5,3 +5,9 @@
 `sequence` gives the peptide in one-letter amino acid notation. The two other columns give the mean measured scavenging activity (%) in the DPPH and ABTS assays. Values are rounded to six decimal places from the final experimental activity table used for regression. The negative apparent DPPH value for LFI is retained as recorded.
 
 This subset documents the tabular assay labels for the representative peptides. Calculating the reported regression metrics uses the full experimental panel and the corresponding out-of-fold predictions.
+
+## Table S5D score–activity associations
+
+[`table_s5_activity_correlations.csv`](table_s5_activity_correlations.csv) uses the original full-library screening scores and the final experimental DPPH and ABTS activities used for regression. It reports values for all 95 synthesised peptides and for the two subsets with strictly less than 70% maximum identity to the screening model's fitting or development set. P values are two-sided and unadjusted. These associations describe the selected, experimentally measured panel.
+
+The final three columns give sums of squared centered ranks for scores and assay activity, and their centered cross-product. Ranks are calculated within each subset, with average ranks for ties. They allow direct numerical verification of Spearman's ρ as `centered_rank_cross_product / sqrt(score_rank_ss * activity_rank_ss)`. The reported P values use a Student t approximation with `n - 2` degrees of freedom and statistic `rho * sqrt((n - 2) / (1 - rho**2))`. This release provides aggregate counts and rank statistics for Table S5.
