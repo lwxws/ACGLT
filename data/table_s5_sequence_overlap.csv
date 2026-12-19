@@ -1,5 +1,0 @@
-reference_set,reference_n,query_set,query_n,exact_match_n,identity_ge90_n,identity_ge80_n,identity_ge70_n,exact_match_antioxidant_n,exact_match_background_n
-Matched development subset,2408,Black bean library,1086,11,12,18,75,9,2
-Matched development subset,2408,Synthesised peptides,95,0,0,1,18,0,0
-Complete matched dataset,3010,Black bean library,1086,14,15,21,90,12,2
-Complete matched dataset,3010,Synthesised peptides,95,0,0,1,23,0,0
