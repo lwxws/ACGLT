@@ -26,21 +26,28 @@ The `sequence` column uses one-letter codes. The `label` is 1 for antioxidant an
 | `peptide_length` | Number of amino acid residues |
 | `classifier_score` | Archived score from the checkpoint used to rank the black bean library |
 
-Classifier scores are model outputs used for prioritisation. Experimental assay measurements for the representative peptides are listed separately below.
+Join the ranked library to the experimental panel by peptide sequence.
 
-## Representative peptide activities
+## Measured activities and out-of-fold predictions
 
-`representative_peptide_activity.csv` contains the six synthesised black bean-derived peptides selected for the molecular interpretation figures in the manuscript. The rows follow the panel order in Figures 5 and 6.
+[Download the workbook](peptide_DPPH_ABTS.xlsx) to inspect the 95 synthesised peptides and the full regression model results. The workbook contains 190 measured assay means and 950 out-of-fold (OOF) predictions. It supersedes the six-peptide example and the three regression summary CSV files.
 
-`sequence` gives the peptide in one-letter amino acid notation. The two other columns give the mean measured scavenging activity (%) in the DPPH and ABTS assays. Values are rounded to six decimal places from the final experimental activity table used for regression. The negative apparent DPPH value for LFI is retained as recorded.
+### Sheet 1 · 肽段与预测
 
-This subset documents the tabular assay labels for the representative peptides. Calculating the reported regression metrics uses the full experimental panel and the corresponding out-of-fold predictions.
+| Assay | Excel table | Data rows | Sequence | Measured activity (%) | OOF predictions (%) for repeats 1–5 | Mean OOF prediction (%) |
+| --- | --- | --- | --- | --- | --- | --- |
+| DPPH | `Full_DPPH` | 5–99 | B | C | D–H | I |
+| ABTS | `Full_ABTS` | 103–197 | B | C | D–H | I |
 
-## Variation in regression performance across five cross-validation repeats
+Column I is hidden in the supplied workbook. Each repeat provides one held-out prediction per peptide from five-fold cross-validation. The measured values are the assay means used for modelling, including negative apparent scavenging values. The two source entries for LFVPPQ are represented by one mean per assay. The workbook contains no individual experimental replicate readings or fold assignments.
 
-[`regression_cv_repeat_variation.csv`](regression_cv_repeat_variation.csv) reports the mean ± sample SD of R², RMSE and MAE across five repeats of the original random five-fold validation of the locked 180-epoch regression model. The five held-out folds were pooled within each repeat to calculate each metric on 95 peptides per assay. RMSE and MAE are in percentage points (pp).
+### Sheet 2 · 评价指标与SD
 
-[`regression_cv_metrics_by_repeat.csv`](regression_cv_metrics_by_repeat.csv) contains the five values underlying each mean and SD. [`regression_mean_oof_performance.csv`](regression_mean_oof_performance.csv) reproduces the Table S2 full-model row using the same 950 out-of-fold predictions. For Table S2, the five predictions for each peptide and assay were averaged first, and then the metrics were calculated on the 95 peptides. This gives R² values of 0.80150 for DPPH and 0.83355 for ABTS.
+Row 5 reports DPPH and row 6 reports ABTS. RMSE and MAE are in percentage points (pp).
+
+- **Full model in Table S2 (D–F).** Average the five OOF predictions for each peptide, then calculate R², RMSE and MAE against the 95 measured activities. The resulting R² values are 0.80150 for DPPH and 0.83355 for ABTS.
+- **Between-repeat SD in Table S2 (G–I).** Calculate each metric separately for each repeat across all 95 peptides, then take its sample standard deviation across the five repeats (divisor 4). These cells display the repeat mean and SD together.
+- **Calculation details.** Unhide J–AD to inspect the five values for R² (J–N), RMSE (O–S) and MAE (T–X) and the corresponding means and SDs (Y–AD).
 
 ## Table S5C sequence overlap
 

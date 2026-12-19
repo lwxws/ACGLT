@@ -20,4 +20,4 @@ From the repository root, run the following command after installing the reposit
 python -m regression.smoke_demo
 ```
 
-The command runs one fold of training and prediction with random synthetic arrays on CPU. It checks the two-assay output shape and finiteness. This partial release contains the core regression implementation and a synthetic example. Exact study scores require the full experimental panel, graph and descriptor preparation pipeline, and checkpoints.
+The command runs one fold of training and prediction with random synthetic arrays on CPU. It checks the two-assay output shape and finiteness. This partial release contains the core regression implementation and a synthetic example. The [experimental panel and saved OOF predictions](../data/peptide_DPPH_ABTS.xlsx) allow recalculation of the full-model metrics in Table S2. Regenerating the predictions from sequences requires the study’s graph and descriptor preparation pipeline and trained checkpoints.
