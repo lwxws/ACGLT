@@ -11,7 +11,9 @@ The revised sequence analyses use **1,505 antioxidant and 1,505 background pepti
 | [`data/matched_3010.csv`](data/matched_3010.csv) | Length-matched reference panel with sequence, label, length and partition for each peptide |
 | [`data/black_bean_peptide_library_1086.csv`](data/black_bean_peptide_library_1086.csv) | All 1,086 black bean peptide sequences, lengths, original screening ranks, and classifier scores |
 | [`data/representative_peptide_activity.csv`](data/representative_peptide_activity.csv) | Six representative peptide sequences and their measured DPPH and ABTS activities |
+| [`data/regression_mean_oof_performance.csv`](data/regression_mean_oof_performance.csv) | Full-model regression performance on mean out-of-fold predictions, corresponding to Table S2 |
 | [`data/regression_cv_repeat_variation.csv`](data/regression_cv_repeat_variation.csv) | Variation in regression performance across five cross-validation repeats |
+| [`data/regression_cv_metrics_by_repeat.csv`](data/regression_cv_metrics_by_repeat.csv) | Full-model regression metrics for the 95 test peptides in each repeat and assay |
 | [`sequence_identity.py`](sequence_identity.py) | Global sequence identity calculation used for the sequence-independence analysis |
 | [`data/table_s5_sequence_overlap.csv`](data/table_s5_sequence_overlap.csv) | Table S5C black bean library and synthesis-panel overlap counts |
 | [`data/table_s5_activity_correlations.csv`](data/table_s5_activity_correlations.csv) | Table S5D Spearman correlations, P values, and aggregate rank statistics |

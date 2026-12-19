@@ -36,9 +36,11 @@ Classifier scores are model outputs used for prioritisation. Experimental assay 
 
 This subset documents the tabular assay labels for the representative peptides. Calculating the reported regression metrics uses the full experimental panel and the corresponding out-of-fold predictions.
 
-## B. Variation in regression performance across five cross-validation repeats
+## Variation in regression performance across five cross-validation repeats
 
 [`regression_cv_repeat_variation.csv`](regression_cv_repeat_variation.csv) reports the mean ± sample SD of R², RMSE and MAE across five repeats of the original random five-fold validation of the locked 180-epoch regression model. The five held-out folds were pooled within each repeat to calculate each metric on 95 peptides per assay. RMSE and MAE are in percentage points (pp).
+
+[`regression_cv_metrics_by_repeat.csv`](regression_cv_metrics_by_repeat.csv) contains the five values underlying each mean and SD. [`regression_mean_oof_performance.csv`](regression_mean_oof_performance.csv) reproduces the Table S2 full-model row using the same 950 out-of-fold predictions. For Table S2, the five predictions for each peptide and assay were averaged first, and then the metrics were calculated on the 95 peptides. This gives R² values of 0.80150 for DPPH and 0.83355 for ABTS.
 
 ## Table S5C sequence overlap
 
